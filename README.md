@@ -3,7 +3,7 @@
 **Windows**
 ```bash
 git clone <URL_REPOSITORY>
-cd <NAMA_PROJECT>
+cd <PoliServ>
 py -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
@@ -13,7 +13,7 @@ py run.py
 **Linux**
 ```bash
 git clone <URL_REPOSITORY>
-cd <NAMA_PROJECT>
+cd <PoliServ>
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
